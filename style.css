@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  width: 100%;
+}
+main header {
+  padding: 2em;
+  height: 3.5em;
+  width: 100%;
+  background-color: navy;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-decoration: none;
+}
+main header h1 {
+  font-size: 1.7em;
+}
+main header nav {
+  display: flex;
+  justify-content: center;
+  color: white;
+  gap: 2em;
+  font-size: 1.5em;
+}
+main header nav .nav-links {
+  display: flex;
+  justify-content: center;
+  list-style-type: none;
+  gap: 15px;
+  color: white;
+}
+main header nav a {
+  text-decoration: none;
+  color: white;
+}
+main header nav a:hover {
+  color: #d0cece;
+}
+main header nav .contact {
+  padding: 5px 8px;
+  font-size: 0.6em;
+  border-radius: 50px;
+  border: none;
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  cursor: pointer;
+}
+main header nav .contact:hover {
+  background-color: rgb(255, 255, 255);
+  color: navy;
+  transition: 0.3s linear;
+  transform: scale(0.9);
+}
+main .home {
+  width: 100%;
+  background-image: linear-gradient(177.6deg, rgb(20, 0, 113) 15.3%, rgb(1, 0, 62) 91.3%);
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+}
+main .home .myinformation {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+main .home .myinformation h1 {
+  padding-top: 0.7em;
+  font-size: 2em;
+  text-align: center;
+}
+main .home .myinformation p {
+  font-size: 1.2em;
+  text-align: center;
+}
+main .home .myinformation .resume {
+  width: -moz-fit-content;
+  width: fit-content;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  display: block;
+  font-size: 1.1em;
+  padding: 4px 7px;
+  border-radius: 1em;
+  border: 2px solid white;
+  color: white;
+  text-decoration: none;
+}
+main .home .myinformation .aboutme {
+  width: -moz-fit-content;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  display: block;
+  gap: 1em;
+  padding: 4px 7px;
+  font-size: 1.1em;
+  border-radius: 1em;
+  border: none;
+}
+main .home .myinformation .socialmedia {
+  display: flex;
+  margin-top: 15px;
+  gap: 15px;
+}
+main .home .myinformation .socialmedia a {
+  text-decoration: none;
+  padding: 5px 10px;
+  color: white;
+  border: 2px solid white;
+  border-radius: 50px;
+  gap: 20px;
+}
+main .home .myinformation .socialmedia a:hover {
+  background-color: white;
+  color: navy;
+  transition: all 0.7s linear;
+}
+main .home .myimage {
+  width: 100%;
+  padding: 1em;
+  display: flex;
+}
+main .home .myimage img {
+  width: 100%;
+  border-radius: 5%;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 1x;
+  }
+  header h1 {
+    font-size: 10px;
+  }
+  header .nav-links {
+    display: none;
+  }
+  header .nav-links a {
+    display: none;
+  }
+  header .contact {
+    font-size: 5px;
+    padding: 5px;
+  }
+}
+@media (min-width: 900px) {
+  .home {
+    flex-direction: row;
+  }
+  .home .myinformation {
+    flex-direction: row;
+  }
+  .home .myimage {
+    flex-direction: row;
+  }
+}/*# sourceMappingURL=style.css.map */

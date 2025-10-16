@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    width: 100%;
+
+    header {
+        padding: 2em;
+        height: 3.5em;
+        width: 100%;
+        background-color: navy;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        text-decoration: none;
+
+        h1 {
+            font-size: 1.7em;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            color: white;
+            gap: 2em;
+            font-size: 1.5em;
+
+            .nav-links {
+                display: flex;
+                justify-content: center;
+                list-style-type: none;
+                gap: 15px;
+                color: white;
+
+            }
+
+
+            a {
+                text-decoration: none;
+                color: white;
+
+                &:hover {
+                    color: #d0cece;
+                }
+            }
+
+            .contact {
+                padding: 5px 8px;
+                font-size: 0.6em;
+                border-radius: 50px;
+                border: none;
+                background-color: transparent;
+                border: 2px solid white;
+                color: white;
+                cursor: pointer;
+
+                &:hover {
+                    background-color: rgb(255, 255, 255);
+                    color: navy;
+                    transition: 0.3s linear;
+                    // box-shadow: 3px 3px 8px rgb(7, 185, 230);
+                    transform: scale(0.9);
+
+
+                }
+
+
+            }
+        }
+    }
+
+    .home {
+        width: 100%;
+        background-image: linear-gradient(177.6deg, rgba(20, 0, 113, 1) 15.3%, rgba(1, 0, 62, 1) 91.3%);
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        color: white;
+
+        .myinformation{
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+
+            h1{
+                padding-top: 0.7em;
+                font-size: 2em;
+                text-align: center;
+            }
+
+            p{
+                // line-height: 1.5;
+                font-size: 1.2em;
+                text-align: center;
+            }
+            
+            .resume{
+                width: fit-content;
+                display: flex;
+                justify-content: center;
+                flex-direction: row;
+                display: block;
+                font-size: 1.1em;
+                padding: 4px 7px;
+                border-radius: 1em;
+                border: 2px solid white;
+                color: white;
+                text-decoration: none;
+            }
+            .aboutme{
+                width: fit-content;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: row;
+                display: block;
+                gap: 1em;
+                padding: 4px 7px;
+                font-size: 1.1em;
+                border-radius: 1em;
+                border: none;
+            }
+            .socialmedia {
+                // @include flexcentre();
+                display: flex;
+                margin-top: 15px;
+                gap: 15px;
+
+                a {
+                    text-decoration: none;
+                    padding: 5px 10px;
+                    color: white;
+                    border: 2px solid white;
+                    border-radius: 50px;
+                    gap: 20px;
+
+                    &:hover {
+                        background-color: white;
+                        color: navy;
+                        transition: all 0.7s linear;
+                    }
+                }
+            }
+
+
+        }
+        .myimage {
+            width: 100%;
+            padding: 1em;
+            display: flex;
+            // overflow: hidden;
+
+            img {
+                width: 100%;
+                border-radius: 5%;
+                // object-position: top;
+                // object-fit: cover;
+            }
+
+        }
+    }
+}
+
+@media (max-width:600px) {
+    header {
+        padding: 1x;
+
+        h1 {
+            font-size: 10px;
+        }
+
+
+        .nav-links {
+            display: none;
+
+            a {
+                display: none;
+            }
+        }
+
+        .contact {
+            font-size: 5px;
+            padding: 5px;
+        }
+    }
+
+}
+
+@media (min-width:900px) {
+    .home{
+        flex-direction: row;
+
+        .myinformation{
+            flex-direction: row;
+        }
+        .myimage{
+            flex-direction: row;
+        }
+    }
+    
+}
